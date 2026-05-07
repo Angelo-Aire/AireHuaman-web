@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+h1 {
+    font-size: 32px;
+    color: rgb(158, 68, 68);
+}
+
+button {
+    font-size: 18px;
+    padding: 8px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.tarjeta {
+    width: 300px;
+    margin: 30px auto;
+    padding: 15px;
+    border: 2px solid rgb(82, 33, 33);
+    background: white;
+    text-align: left;
+}
+
+.dato1 {
+    color: red;
+    font-size: 18px;
+}
+
+.dato2 {
+    color: blue;
+    font-size: 20px;
+}
+
+.dato3 {
+    color: green;
+    font-size: 16px;
+}
+
+.dato4 {
+    color: orange;
+    font-size: 22px;
+}
+.dato5 {
+    color: rgb(143, 12, 175);
+    font-size: 20px;
+
+}
+.dato6 {
+    color: rgba(87, 161, 221, 0.678);
+    font-size: 20px;
+}
